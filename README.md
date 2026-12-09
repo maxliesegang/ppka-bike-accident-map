@@ -16,7 +16,7 @@ Hotspot counts are not exposure-adjusted. Unfallatlas coordinates are approximat
 
 ## Run locally
 
-Requirements: Node.js 22+ and npm 10+.
+Requirements: Node.js 24+ and npm 11+.
 
 ```bash
 npm ci

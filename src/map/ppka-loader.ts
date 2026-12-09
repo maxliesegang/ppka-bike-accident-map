@@ -263,9 +263,9 @@ function buildPopupProperties(row: PpkaAccidentRow): Record<string, unknown> {
     properties['Anzahl Beteiligte'] = row.participants;
   }
 
-  properties['Getötete'] = row.casualties.killed;
-  properties['Schwerverletzte'] = row.casualties.severelyInjured;
-  properties['Leichtverletzte'] = row.casualties.slightlyInjured;
+  properties.Getötete = row.casualties.killed;
+  properties.Schwerverletzte = row.casualties.severelyInjured;
+  properties.Leichtverletzte = row.casualties.slightlyInjured;
 
   return { ...properties, ...row.details };
 }
