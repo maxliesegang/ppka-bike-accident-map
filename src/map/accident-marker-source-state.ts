@@ -15,8 +15,7 @@ import { openAccidentPopup } from './map-popup';
  * not built for every loaded accident).
  */
 export type AccidentPopupPropertySource =
-  | Record<string, unknown>
-  | (() => Record<string, unknown>);
+  Record<string, unknown> | (() => Record<string, unknown>);
 
 export function resolvePopupProperties(
   popupProperties: AccidentPopupPropertySource,
